@@ -1,14 +1,4 @@
-<h1 align="center">Hi, I'm Ali Hassan 👋</h1>
-<h3 align="center">Full Stack Developer · Laravel & ReactJS · Punjab, Pakistan</h3>
-
-<p align="center">
-  <a href="mailto:thealihassan.dev@gmail.com">📧 thealihassan.dev@gmail.com</a> &nbsp;|&nbsp;
-  <a href="tel:+923250861620">📞 +92 325 0861620</a>
-</p>
-
----
-
-## 👨‍💻 About Me
+## About Me
 
 I'm a Full Stack Developer with **4+ years of experience** building scalable web applications. My core stack is **Laravel + ReactJS**, and I enjoy working on complex backend architecture, RESTful API design, and database optimization. Recently I've been diving deep into **AI integration** — including real-time voice interfaces powered by OpenAI and Twilio.
 
@@ -16,7 +6,7 @@ I care about writing clean, maintainable code and delivering measurable results,
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 **Backend**
 
@@ -49,40 +39,30 @@ I care about writing clean, maintainable code and delivering measurable results,
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🏢 HRM System
+### HRM System
 > **Laravel · ReactJS · WordPress**
 
 A full-featured Human Resource Management system built with a decoupled architecture. React powers the frontend SPA, Laravel handles all business logic and REST APIs, and WordPress serves as the marketing platform. Covers employee management, payroll processing, and attendance tracking.
 
 ---
 
-### 🏠 Real Estate Lead Management Platform
+### Real Estate Lead Management Platform
 > **Laravel · ReactJS · Meta Graph API**
 
 A lead management system that integrates with the Meta Graph API to automatically sync Facebook ad campaigns and lead data. Eliminated manual data entry and significantly reduced response times for real estate clients.
 
 ---
 
-### 🎙️ AI Voice Assistant Integration
+### AI Voice Assistant Integration
 > **Laravel · ReactJS · OpenAI Realtime API · Twilio**
 
 A real-time voice interaction system that connects OpenAI's Realtime API with Twilio via WebSocket for low-latency bidirectional audio streaming. Enables AI-driven voice interfaces for live customer interactions.
 
 ---
 
-## 📈 By the Numbers
-
-| Achievement | Impact |
-|---|---|
-| API automation for cross-platform sync | ↓ 50% manual admin tasks |
-| MySQL indexing & schema optimization | ↓ 40% query execution time |
-| Multi-tier Laravel + React architecture | ↑ 30% operational throughput |
-
----
-
-## 💼 Experience
+## Experience
 
 | Company | Role | Period |
 |---|---|---|
@@ -93,9 +73,9 @@ A real-time voice interaction system that connects OpenAI's Realtime API with Tw
 
 ---
 
-## 📬 Get In Touch
+## Get In Touch
 
 I'm open to interesting projects and opportunities. Feel free to reach out!
 
-- 📧 [thealihassan.dev@gmail.com](mailto:thealihassan.dev@gmail.com)
-- 📞 [+92 325 0861620](tel:+923250861620)
+- [thealihassan.dev@gmail.com](mailto:thealihassan.dev@gmail.com)
+- [+92 325 0861620](tel:+923250861620)
